@@ -2,7 +2,7 @@
 
 ![Status](https://img.shields.io/badge/status-ativo-brightgreen)     
 ![Versão](https://img.shields.io/badge/vers%C3%A3o-1.0.0-blue)
-![Contexto](https://img.shields.io/badge/contexto-medicina-red)
+![Contexto](https://img.shields.io/badge/contexto-medicina-red)   
 
 Sistema especializado em visão computacional e leitura óptica (OMR) para extração automatizada de dados de cartões de resposta preenchidos manualmente, com correção automática baseada em gabarito oficial cadastrado manualmente e geração de relatórios imprimíveis. Desenvolvido com foco em precisão absoluta, sendo ideal para avaliações de alto risco, como provas de medicina, onde um único erro de leitura pode prejudicar o aluno.
 
