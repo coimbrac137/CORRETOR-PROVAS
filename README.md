@@ -1,6 +1,6 @@
 # 📝 Sistema de Leitura Óptica de Cartões de Resposta (OMR)
 
-![Status](https://img.shields.io/badge/status-ativo-brightgreen)     
+![Status](https://img.shields.io/badge/status-ativo-brightgreen)       
 ![Versão](https://img.shields.io/badge/vers%C3%A3o-1.0.0-blue)   
 ![Contexto](https://img.shields.io/badge/contexto-medicina-red)     
 
